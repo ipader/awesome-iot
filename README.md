@@ -362,6 +362,7 @@ Brillo 基于 Android 开发，它是一个物联网的底层系统，属于硬�
 		* [Vivado High-Level Synthesis](http://www.xilinx.com/products/design-tools/vivado/integration/esl-design.html): HLS, OpenCV 等高级接口调用 
 	* [VHDL（Very-High-Speed Integrated Circuit Hardware Description Language）](https://zh.wikipedia.org/wiki/VHDL)：超高速集成电路（VHSIC）硬件描述语言（HDL）。
 	* [NI Single-board RIO](http://sine.ni.com/nips/cds/view/p/lang/zhs/nid/212788)：图形化开发平台，无需掌握 HDL。采用 NI CompactRIO 相同硬件架构。
+* [IoT DC3](https://github.com/pnoker/iot-dc3)：基于 Spring Cloud 的开源分布式工业物联网平台，内置 28 种协议驱动（Modbus、OPC UA、西门子 S7、BACnet 等），支持 AI 智能运维。[文档](https://docs.dc3.site)
 
 ### 人工智能
 * 微软
