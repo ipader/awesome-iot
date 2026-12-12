@@ -172,6 +172,7 @@ Brillo 基于 Android 开发，它是一个物联网的底层系统，属于硬�
 * [MakerFaire 深圳](http://www.makerfaireshenzhen.com/)
 
 ### 资源合集
+* [BotsTest](https://botstest.com/)：机器人硬件与具身智能资源目录，可查看机器人本体的规格来源，并查找相关开发工具、模型、数据集与评测基准。
 * [phodal/awesome-iot](https://github.com/phodal/awesome-iot)：这份物联网学习参考大全太给力。从物联网协议、嵌入式系统、相关开源库、相关书籍、博客、学习笔记、标准应有尽有。对于新入行者，来一弹这个也是很受用的。作者：[@Phodal](http://weibo.com/phodal)
 
 ### 硬件零售
