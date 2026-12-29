@@ -122,6 +122,7 @@ Brillo 基于 Android 开发，它是一个物联网的底层系统，属于硬�
 * [GeoThings](http://geothings.io/)：野外作业 Arduino 开发板。配备 GPS、Mobile、SD、太阳能，云支持。
 * [Ruff](https://ruff.io/zh-cn/)：JavaScript 开发硬件 By [@Roy厉](http://weibo.com/seabus)
 * [ROS 机器人开源开发平台](http://www.ros.org)
+* [itwalks](https://github.com/abdumutalipabay0/itwalks)：舵机步行机器人的开源仿真工具，配合编程智能体使用。智能体画机身，itwalks 在 MuJoCo 中搜索步态，并生成 Arduino、ESP32 和树莓派 Pico 的程序。目前只有仿真结果，还没有人做出实物。
 
 ### 编程环境
 * [NodeJs](http://nodejs.org)
